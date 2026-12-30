@@ -1,7 +1,10 @@
-import Image from "next/image";
+import FrontendLayout from "@/components/layouts/FrontendLayout";
+
 
 export default function Home() {
   return (
-    <h2>Hello BazarWala</h2>
+    <FrontendLayout>
+      <h1>Grocery Cart Bazarwala</h1>
+</FrontendLayout>
   );
 }
