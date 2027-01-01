@@ -1,5 +1,6 @@
 import Banner from "@/components/home/Banner";
 import CategorySection from "@/components/home/CategorySection";
+import NewArrivals from "@/components/home/NewArrivals";
 import FrontendLayout from "@/components/layouts/FrontendLayout";
 
 export default function Home() {
@@ -8,6 +9,7 @@ export default function Home() {
       <div className="mt-8">
         <Banner />
         <CategorySection />
+        <NewArrivals/>
       </div>
     </FrontendLayout>
   );
