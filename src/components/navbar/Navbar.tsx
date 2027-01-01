@@ -101,7 +101,7 @@ export default function Navbar() {
               <span className="absolute -right-2 -top-2 flex h-4 w-4 items-center justify-center rounded-full bg-[#4FBF8B] text[9px] text-white"></span>
             </div>
           </button>
-            <button>Cart</button>
+          <button>Cart</button>
           {/* Mobile Search  */}
 
           <div className="flex w-full max-w-xs items-center gap-2 rounded-full border border-border bg-white px-3 transition focus-within:border-[#4FBF8B]">
