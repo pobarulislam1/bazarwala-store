@@ -3,6 +3,7 @@ import Banner from "@/components/home/Banner";
 import CategorySection from "@/components/home/CategorySection";
 import NewArrivals from "@/components/home/NewArrivals";
 import FrontendLayout from "@/components/layouts/FrontendLayout";
+import Footer from "@/components/ui/Footer";
 
 export default function Home() {
   return (
@@ -11,7 +12,8 @@ export default function Home() {
         <Banner />
         <CategorySection />
         <NewArrivals />
-        <AboutSection/>
+        <AboutSection />
+        <Footer/>
       </div>
     </FrontendLayout>
   );

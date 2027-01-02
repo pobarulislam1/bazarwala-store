@@ -18,8 +18,10 @@ export default function Navbar() {
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-white">
             <FiPackage size={22} />
           </div>
+          {/* <span className="text-4xl text-[#4FBF8B] font-bold">B</span> */}
+
           <span className="text-xl font-bold text-text">
-            BazarWala <span className="text-[#4FBF8B]">Store</span>
+            Bazar <span className="text-[#4FBF8B]">Wala</span>
           </span>
         </Link>
 

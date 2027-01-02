@@ -9,18 +9,20 @@ export default function AboutSection() {
       <div className="mx-auto grid max-w-7xl items-center gap-10 md:grid-cols-2 md:gap-16">
         {/* imgae  */}
 
-        <Image
-          src="/Images/about.png"
-          width={800}
-          height={650}
-          className="h-auto w-full object-cover"
-          alt="Fresh Groceries"
-        />
+        <div className="relative overflow-hidden rounded-2xl">
+          <Image
+            src="/Images/about.png"
+            width={800}
+            height={650}
+            className="h-auto w-full object-cover"
+            alt="Fresh Groceries"
+          />
 
-        {/* Small Badeg  */}
-        <div className="absolute bottom-5 left-5 rounde-xl bg-white px-5 py-4 shadow-lg">
-          <p className="text-2xl font-bold text-[#4FBF8B]">100%</p>
-          <p className="text-sm text-muted">Fresh & Quality</p>
+          {/* Small Badeg  */}
+          <div className="absolute bottom-5 left-5 rounded-xl bg-white px-5 py-4 shadow-lg">
+            <p className="text-2xl font-bold text-[#4FBF8B]">100%</p>
+            <p className="text-sm text-muted">Fresh & Quality</p>
+          </div>
         </div>
         {/* content  */}
         <div>
