@@ -1,3 +1,4 @@
+import AboutSection from "@/components/home/AboutSection";
 import Banner from "@/components/home/Banner";
 import CategorySection from "@/components/home/CategorySection";
 import NewArrivals from "@/components/home/NewArrivals";
@@ -9,7 +10,8 @@ export default function Home() {
       <div className="mt-8">
         <Banner />
         <CategorySection />
-        <NewArrivals/>
+        <NewArrivals />
+        <AboutSection/>
       </div>
     </FrontendLayout>
   );
